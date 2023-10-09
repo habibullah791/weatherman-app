@@ -1,5 +1,4 @@
 # Editors
-.vscode/
 .idea/
 
 
@@ -36,8 +35,9 @@ instance/
 *.pyo
 __pycache__/
 .pytest_cache/
-.env
 
 
 # virtual environment
 env/
+config.bat
+node_modules

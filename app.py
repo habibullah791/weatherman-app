@@ -1,4 +1,5 @@
 # app.py (or main.py)
+import utils.session
 from flask import Flask
 from routes.Routes import weatherManApp
 
